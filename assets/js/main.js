@@ -31,8 +31,8 @@ const journeyLink=document.querySelector('.journey-button[href="#about"]');
 if(journeyLink&&heroScene)journeyLink.addEventListener("click",()=>{heroScene.classList.add("journeying");setTimeout(()=>heroScene.classList.remove("journeying"),1800)});
 
 const soundButton=document.querySelector(".sound-toggle"),volumeControl=document.querySelector(".sound-volume input"),soundLabel=document.querySelector(".sound-label");
-let audioContext=null,masterGain=null,soundStarted=false;
-function initializeSoundscape(){const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return false;audioContext=new AudioContextClass();masterGain=audioContext.createGain();masterGain.gain.value=0;const filter=audioContext.createBiquadFilter();filter.type="lowpass";filter.frequency.value=780;filter.Q.value=.45;filter.connect(masterGain);masterGain.connect(audioContext.destination);
+let audioContext=null,masterGain=null,soundStarted=false,ambientFilter=null;
+function initializeSoundscape(){const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return false;audioContext=new AudioContextClass();masterGain=audioContext.createGain();masterGain.gain.value=0;const filter=audioContext.createBiquadFilter();ambientFilter=filter;filter.type="lowpass";filter.frequency.value=780;filter.Q.value=.45;filter.connect(masterGain);masterGain.connect(audioContext.destination);
  const notes=[110,164.81,220,261.63];notes.forEach((frequency,index)=>{const oscillator=audioContext.createOscillator(),voiceGain=audioContext.createGain();oscillator.type=index===0?"triangle":"sine";oscillator.frequency.value=frequency;oscillator.detune.value=index%2?4:-3;voiceGain.gain.value=index===0?.22:.075;oscillator.connect(voiceGain);voiceGain.connect(filter);oscillator.start()});
  const lfo=audioContext.createOscillator(),lfoGain=audioContext.createGain();lfo.frequency.value=.075;lfoGain.gain.value=120;lfo.connect(lfoGain);lfoGain.connect(filter.frequency);lfo.start();soundStarted=true;return true}
 function setSoundEnabled(enabled){if(!soundButton)return;if(enabled&&!soundStarted&&!initializeSoundscape()){showStoryToast("Ambient sound is not supported in this browser.");return}if(enabled&&audioContext?.state==="suspended")audioContext.resume();const volume=Number(volumeControl?.value||.08);if(masterGain&&audioContext)masterGain.gain.setTargetAtTime(enabled?volume:0,audioContext.currentTime,.8);soundButton.setAttribute("aria-pressed",String(enabled));soundButton.setAttribute("aria-label",enabled?"Turn ambient sound off":"Enable ambient sound");if(soundLabel)soundLabel.textContent=enabled?"SOUND ON":"SOUND OFF"}
@@ -50,3 +50,8 @@ if(navSections.length&&"IntersectionObserver"in window){const navObserver=new In
 
 const stationMarker=document.querySelector(".station-marker");
 if(stationMarker&&experienceToggle)stationMarker.addEventListener("click",()=>experienceToggle.click());
+
+
+let ambientFilter=null;
+const soundScenes=[{selector:".hero",frequency:1050},{selector:".city-scene",frequency:720},{selector:".experience-section",frequency:590},{selector:".education-section",frequency:860},{selector:".skills-section",frequency:1450},{selector:".final-scene",frequency:510}];
+if("IntersectionObserver"in window){const moodObserver=new IntersectionObserver(entries=>{const active=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(active&&ambientFilter&&audioContext&&soundButton?.getAttribute("aria-pressed")==="true"){const mood=soundScenes.find(item=>document.querySelector(item.selector)===active.target);if(mood)ambientFilter.frequency.setTargetAtTime(mood.frequency,audioContext.currentTime,2.2)}},{threshold:[.15,.35,.55]});soundScenes.forEach(item=>{const section=document.querySelector(item.selector);if(section)moodObserver.observe(section)})}
