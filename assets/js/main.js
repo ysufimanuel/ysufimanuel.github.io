@@ -46,3 +46,7 @@ if(heroScene&&matchMedia("(hover:hover) and (pointer:fine)").matches&&!reduced){
 
 const navSections=document.querySelectorAll("main section[id]");
 if(navSections.length&&"IntersectionObserver"in window){const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){document.querySelectorAll(".nav a").forEach(link=>link.classList.toggle("active",link.hash==="#"+entry.target.id))}}),{rootMargin:"-35% 0px -55% 0px"});navSections.forEach(section=>navObserver.observe(section))}
+
+
+const stationMarker=document.querySelector(".station-marker");
+if(stationMarker&&experienceToggle)stationMarker.addEventListener("click",()=>experienceToggle.click());
