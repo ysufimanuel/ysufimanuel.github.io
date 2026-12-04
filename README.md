@@ -7,29 +7,42 @@ A cinematic, anime-inspired personal portfolio built with semantic HTML, respons
 
 ## Experience
 
-- Celestial landing scene with layered sky, clouds, mountains, and a moving comet
-- Story-led introduction and atmospheric city / railway interludes
-- Selected project gallery with direct live-site and repository links
+- Celestial landing scene with layered sky, clouds, mountains, comet, and pointer parallax
+- Story-led introduction with a floating identity treatment
+- Sunset city and railway interludes, including lazy-loaded background video scenes
+- Interactive railway timeline for professional experience
+- Dreamy school environment for education
+- Selected project gallery with full-screen detail dialogs and direct live / source links
 - Interactive skill constellations
 - Visual journal and twilight contact finale
+- Original procedural ambient soundscape with a global toggle and volume control
+- Interactive comet / ribbon easter eggs
 - Responsive navigation, scroll progress, reveal transitions, and animated starfield
-- Reduced-motion support and mobile-friendly CSS fallbacks
+- Reduced-motion fallback, lazy video playback, and mobile scene simplification
 
 ## Stack
 
 - Semantic HTML
 - CSS (responsive design system, layered environments, keyframe animation, reduced-motion support)
-- Vanilla JavaScript (navigation, scroll progress, IntersectionObserver reveals, interactive skill constellation, canvas starfield)
+- Vanilla JavaScript (navigation, scroll progress, IntersectionObserver, project dialogs, Web Audio API, lazy video playback, canvas starfield)
 - Google Fonts: Manrope, Playfair Display, DM Mono
 - GitHub Pages
 
-## Existing portfolio data
+## Portfolio data
 
-The redesign retains the profile introduction, location, project names and descriptions, technology tags, live links, GitHub links, photography gallery, Instagram, WhatsApp, and CV link that were present in the previous site.
+The existing profile introduction, location, four featured projects, project descriptions, technology tags, live links, GitHub links, photography gallery, Instagram, WhatsApp, and CV link are retained.
 
-The previous `index.html` did not contain structured education or employment-history records, so the redesign does not invent those details.
+The portfolio also includes the education and internship details supplied for the portfolio owner's professional profile:
+- SMK Syadam Bojonggede — Computer and Network Engineering / TKJT, graduated 2026.
+- PT Trinity Media Indonesia — internship, 4 February 2025 to 4 August 2025, across IT Support, Logistics, and Customer Service.
 
-## Deployment
+## Media and sound
+
+Background video scenes use existing media assets from the owner's `portofolio` repository. Videos are loaded only near the viewport, muted, paused when out of view, and disabled when reduced motion is requested.
+
+The sound control generates a quiet original ambient synthesizer pad with the Web Audio API. It starts only after a visitor enables it. No third-party soundtrack is bundled or played.
+
+## Deployment and safety
 
 This repository is the GitHub Pages user site for the `ysufimanuel` account. The production site is served from the root of the `main` branch. This redesign is isolated on its own branch and does not change production until it is intentionally merged into `main`.
 
