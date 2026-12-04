@@ -3,117 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4ef">
-  <meta name="description" content="Yusuf Imanuel is a Full-Stack Developer building thoughtful digital products, web applications and mobile experiences.">
-  <meta property="og:title" content="Yusuf Imanuel | Full-Stack Developer">
-  <meta property="og:description" content="Building useful digital experiences with thoughtful design and dependable engineering.">
+  <meta name="theme-color" content="#101a35">
+  <meta name="description" content="Yusuf Imanuel — developer, visual thinker, and builder of thoughtful digital experiences. Explore selected work, skills, and the journey behind them.">
+  <meta property="og:title" content="Yusuf Imanuel — Every Journey Begins With a Dream">
+  <meta property="og:description" content="A creative mind. A digital universe. Countless possibilities.">
   <meta property="og:type" content="website">
-  <title>Yusuf Imanuel — Full-Stack Developer</title>
+  <meta property="og:image" content="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/img.jpg">
+  <title>Yusuf Imanuel — Every Journey Begins With a Dream</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <div class="page-grain" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas class="sky-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Yusuf Imanuel home">YI<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <a class="brand" href="#home" aria-label="Yusuf Imanuel home">YI<span>✳</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#work">Selected work</a><a href="#skills">Expertise</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+      <a href="#about">The story</a><a href="#work">Selected work</a><a href="#skills">Constellations</a><a href="#journal">Journal</a><a href="#contact" class="nav-contact">Let's connect <span>↗</span></a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES <span class="eyebrow-line"></span> INDONESIA</p>
-        <h1>Turning ideas<br>into <em>useful</em><br>experiences<span class="period">.</span></h1>
-        <p class="hero-lead">I'm Yusuf, a Full-Stack Developer focused on building clean interfaces, practical systems, and digital products that solve real problems.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#work">Explore my work <span>↘</span></a>
-          <a class="text-link" href="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/documents/cv.pdf" target="_blank" rel="noreferrer">Download CV ↗</a><a class="text-link" href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">GitHub profile ↗</a>
-        </div>
-        <div class="hero-meta"><span>01 / 04</span><span>DESIGN MINDED · ENGINEERING FOCUSED</span></div>
+  <main id="home">
+    <section class="hero scene" aria-labelledby="hero-title">
+      <div class="sky-glow"></div><div class="sun-disc"></div>
+      <div class="cloud cloud-back"></div><div class="cloud cloud-mid"></div><div class="cloud cloud-front"></div>
+      <div class="mountain mountain-far"></div><div class="mountain mountain-near"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-star">✳</span> WELCOME TO MY WORLD <span class="eyebrow-rule"></span> BOGOR, INDONESIA</p>
+        <h1 id="hero-title">Every journey<br>begins with <em>a dream.</em></h1>
+        <p class="hero-lead">A creative mind. A digital universe.<br>Countless possibilities.</p>
+        <div class="hero-actions"><a class="journey-button" href="#about">Begin the journey <span>↘</span></a><a class="quiet-link" href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">Explore GitHub ↗</a></div>
       </div>
-      <div class="hero-art">
-        <div class="art-frame">
-          <img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/img.jpg" alt="Portrait of Yusuf Imanuel" fetchpriority="high">
-          <div class="art-overlay"></div>
-          <div class="art-label"><span>FIG. 01</span><span>THE PERSON BEHIND THE PIXELS</span></div>
-        </div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="floating-note"><span class="note-mark">✳</span><span>Curiosity<br>in motion.</span></div>
-        <span class="side-index">BOGOR, WEST JAVA · 2026</span>
-      </div>
+      <div class="hero-portrait-wrap"><div class="portrait-orbit"></div><img class="hero-portrait" src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/img.jpg" alt="Portrait of Yusuf Imanuel" fetchpriority="high"><span class="portrait-caption">THE PERSON BEHIND THE PIXELS · 01</span></div>
+      <div class="comet" aria-hidden="true"><i></i></div>
+      <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><i></i></a>
+      <span class="hero-coordinate">06°35' S&nbsp; 106°48' E</span>
     </section>
 
-    <section class="intro section-wrap" id="about">
-      <div class="section-kicker"><span>01</span> / A LITTLE INTRODUCTION</div>
-      <div class="intro-content">
-        <h2>I care about how things <em>work</em>,<br>and how they <em>feel.</em></h2>
-        <div class="intro-detail">
-          <p>I enjoy working across the stack, from shaping a clear user interface to connecting the logic and data behind it. My approach blends technical curiosity with an eye for visual detail.</p>
-          <p>Outside development, photography and music have taught me to notice composition, rhythm, and the small details that make an experience memorable.</p>
-          <a class="underlined-link" href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">A bit more about what I build <span>↗</span></a>
-        </div>
+    <section class="celestial-intro section-pad" id="about">
+      <div class="section-kicker"><span>01</span> / SOMEWHERE BETWEEN IMAGINATION AND REALITY</div>
+      <div class="intro-grid">
+        <div><p class="overline">THIS IS WHERE MY JOURNEY BEGINS</p><h2>I care about how things <em>work</em>,<br>and how they <em>feel.</em></h2></div>
+        <div class="intro-copy"><p>I'm Yusuf, a Full-Stack Developer focused on building clean interfaces, practical systems, and digital products that solve real problems.</p><p>I enjoy working across the stack, from shaping a clear user interface to connecting the logic and data behind it. My approach blends technical curiosity with an eye for visual detail.</p><p>Outside development, photography and music have taught me to notice composition, rhythm, and the small details that make an experience memorable.</p><a class="underlined-link" href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">A bit more about what I build <span>↗</span></a></div>
       </div>
+      <div class="profile-ribbon"><span>YUSUF IMANUEL</span><span>FULL-STACK DEVELOPER</span><span>INDONESIA · 2026</span></div>
     </section>
 
-    <section class="work section-wrap" id="work">
-      <div class="section-heading"><div><div class="section-kicker"><span>02</span> / SELECTED WORK</div><h2>Built with <em>purpose.</em></h2></div><p>A selection of products and experiments<br>that reflect how I think and build.</p></div>
+    <section class="city-scene scene-divider" aria-label="A quiet city at sunset">
+      <div class="city-sun"></div><div class="city-cloud city-cloud-one"></div><div class="city-cloud city-cloud-two"></div>
+      <div class="cityline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="rail-wire"></div><div class="rail-pole"></div><div class="rail-track"></div>
+      <div class="scene-caption"><span>02 / THE CITY BETWEEN STOPS</span><span>KEEP MOVING. KEEP MAKING.</span></div>
+    </section>
+
+    <section class="work-section section-pad" id="work">
+      <div class="section-heading"><div><div class="section-kicker"><span>02</span> / THE MEMORY GALLERY</div><h2>Things I've <em>brought to life.</em></h2></div><p>Every project starts with a question.<br>These are a few answers in progress.</p></div>
       <div class="project-grid">
-        <a class="project-card project-large" href="https://getchurchly.vercel.app/login" target="_blank" rel="noreferrer">
-          <div class="project-visual church-visual"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><span>CHURCH MANAGEMENT</span></div><div class="mock-body"><div class="mock-sidebar"></div><div class="mock-main"><div class="mock-heading"></div><div class="mock-stats"><b></b><b></b><b></b></div><div class="mock-chart"></div></div></div></div><span class="visual-caption">WEB APPLICATION / 01</span></div>
-          <div class="project-info"><div><span class="project-type">WEB APP · MANAGEMENT SYSTEM</span><h3>Church Management System</h3><p>A centralized platform for church operations, member records, finances, and service schedules.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>JavaScript</span><span>Firebase</span><span>Tailwind CSS</span></div>
+        <a class="project-card project-wide" href="https://getchurchly.vercel.app/login" target="_blank" rel="noreferrer">
+          <div class="project-art church-art"><div class="holo-window"><div class="holo-top"><i></i><i></i><i></i><span>CHURCH MANAGEMENT</span></div><div class="holo-layout"><div class="holo-side"></div><div class="holo-content"><b></b><div><i></i><i></i><i></i></div><span></span></div></div></div><span class="art-index">MEMORY 001 / WEB APPLICATION</span></div>
+          <div class="project-info"><div><span class="project-type">WEB APP · MANAGEMENT SYSTEM</span><h3>Church Management System</h3><p>A centralized platform for church operations, member records, finances, and service schedules.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>JavaScript</span><span>Firebase</span><span>Tailwind CSS</span></div>
         </a>
         <a class="project-card" href="https://github.com/ysufimanuel/churchmanagement" target="_blank" rel="noreferrer">
-          <div class="project-visual mobile-visual"><div class="phone"><div class="phone-notch"></div><div class="phone-screen"><div class="phone-greet">Good morning</div><div class="phone-title">Your church<br>at a glance.</div><div class="phone-card"></div><div class="phone-row"><i></i><i></i><i></i></div><div class="phone-lines"></div></div></div><span class="visual-caption">ANDROID / 02</span></div>
-          <div class="project-info"><div><span class="project-type">ANDROID · NATIVE APP</span><h3>Churchly Mobile</h3><p>A native Android companion for church management workflows.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>Kotlin</span><span>Jetpack Compose</span><span>Android</span></div>
+          <div class="project-art mobile-art"><div class="phone"><div class="phone-notch"></div><div class="phone-screen"><small>GOOD MORNING</small><b>Your church<br>at a glance.</b><i></i><div><span></span><span></span><span></span></div><hr><hr></div></div><span class="art-index">MEMORY 002 / ANDROID</span></div>
+          <div class="project-info"><div><span class="project-type">ANDROID · NATIVE APP</span><h3>Churchly Mobile</h3><p>A native Android companion for church management workflows.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>Kotlin</span><span>Jetpack Compose</span><span>Android</span></div>
         </a>
         <a class="project-card" href="https://store-id-ysufimanuel.vercel.app" target="_blank" rel="noreferrer">
-          <div class="project-visual store-visual"><div class="store-card"><span>STORE.ID / BUSINESS OVERVIEW</span><strong>Rp 24.850.000</strong><small>Total revenue</small><div class="store-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-caption">BUSINESS PLATFORM / 03</span></div>
-          <div class="project-info"><div><span class="project-type">WEB APP · BUSINESS PLATFORM</span><h3>Store.id</h3><p>A business workspace connecting sales, finance, and inventory operations.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>Next.js</span><span>Supabase</span><span>JavaScript</span></div>
+          <div class="project-art store-art"><div class="store-holo"><small>STORE.ID / BUSINESS OVERVIEW</small><strong>Rp 24.850.000</strong><span>Total revenue</span><div class="store-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="art-index">MEMORY 003 / BUSINESS PLATFORM</span></div>
+          <div class="project-info"><div><span class="project-type">WEB APP · BUSINESS PLATFORM</span><h3>Store.id</h3><p>A business workspace connecting sales, finance, and inventory operations.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>Next.js</span><span>Supabase</span><span>JavaScript</span></div>
         </a>
-        <a class="project-card project-large" href="https://pillarians-group.vercel.app" target="_blank" rel="noreferrer">
-          <div class="project-visual growth-visual"><div class="growth-word">PILLARIANS<span>GROUP</span></div><div class="growth-orb"></div><span class="visual-caption">CORPORATE WEBSITE / 04</span></div>
-          <div class="project-info"><div><span class="project-type">CORPORATE · WEB EXPERIENCE</span><h3>Pillarians Group</h3><p>A corporate digital presence built around clarity, credibility, and a refined visual system.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>HTML</span><span>CSS</span><span>Firebase</span><span>Vercel</span></div>
+        <a class="project-card project-wide" href="https://pillarians-group.vercel.app" target="_blank" rel="noreferrer">
+          <div class="project-art growth-art"><div class="growth-type">PILLARIANS <em>GROUP</em></div><div class="growth-planet"></div><span class="art-index">MEMORY 004 / CORPORATE EXPERIENCE</span></div>
+          <div class="project-info"><div><span class="project-type">CORPORATE · WEB EXPERIENCE</span><h3>Pillarians Group</h3><p>A corporate digital presence built around clarity, credibility, and a refined visual system.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>HTML</span><span>CSS</span><span>Firebase</span><span>Vercel</span></div>
         </a>
       </div>
-      <div class="work-foot"><span>MORE EXPERIMENTS & SOURCE CODE</span><a class="underlined-link" href="https://github.com/ysufimanuel?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span>↗</span></a></div>
+      <div class="work-foot"><span>THE STORY CONTINUES</span><a class="underlined-link" href="https://github.com/ysufimanuel?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span>↗</span></a></div>
     </section>
 
-    <section class="expertise section-wrap" id="skills">
-      <div class="section-kicker"><span>03</span> / WHAT I BRING</div>
-      <div class="expertise-layout"><h2>Thoughtful<br>from <em>front to back.</em></h2>
-        <div class="expertise-list">
-          <article><span>01</span><div><h3>Frontend development</h3><p>Responsive interfaces, component-driven layouts, accessibility, and interaction design.</p><small>HTML · CSS · JavaScript · Tailwind CSS</small></div></article>
-          <article><span>02</span><div><h3>Backend & data</h3><p>Application logic, authentication, database structures, and practical integrations.</p><small>Firebase · Supabase · REST APIs</small></div></article>
-          <article><span>03</span><div><h3>Product thinking</h3><p>Turning requirements into usable flows, clear information, and maintainable solutions.</p><small>UI/UX · Git · Problem solving</small></div></article>
+    <section class="railway-scene scene-divider" aria-label="Railway through a sunset landscape">
+      <div class="rail-sky"></div><div class="rail-sun"></div><div class="rail-hill hill-one"></div><div class="rail-hill hill-two"></div><div class="rail-lines"><i></i><i></i></div><div class="railway-train"><span></span><span></span><span></span></div><div class="railway-caption">A GOOD JOURNEY IS BUILT ONE STATION AT A TIME.</div>
+    </section>
+
+    <section class="skills-section section-pad" id="skills">
+      <div class="section-kicker"><span>03</span> / THE CONSTELLATION UNIVERSE</div>
+      <div class="skills-layout"><div><p class="overline">A MAP OF WHAT I KNOW</p><h2>Connected by<br><em>curiosity.</em></h2><p class="skills-lead">A growing toolkit for turning ideas into useful digital experiences. Select a constellation to explore the areas I work with.</p></div>
+        <div class="constellation" aria-label="Interactive skill constellations">
+          <svg viewBox="0 0 520 390" role="img" aria-label="Connected stars representing development skills"><path d="M90 90 L180 55 L250 120 L350 70 L430 145 M90 90 L120 220 L250 120 L300 250 L430 145 M120 220 L210 330 L300 250 L390 330 L430 145 M180 55 L210 330 M350 70 L390 330" /></svg>
+          <button class="star-node node-frontend active" data-skill="frontend"><i></i><span>Frontend</span></button><button class="star-node node-backend" data-skill="backend"><i></i><span>Backend & Data</span></button><button class="star-node node-product" data-skill="product"><i></i><span>Product</span></button>
+          <button class="star-node node-tools" data-skill="tools"><i></i><span>Tools</span></button><button class="star-node node-creative" data-skill="creative"><i></i><span>Creative</span></button>
+          <div class="star-detail" aria-live="polite"><span class="detail-label">CONSTELLATION 01</span><h3>Frontend development</h3><p>Responsive interfaces, component-driven layouts, accessibility, and interaction design.</p><div class="detail-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Tailwind CSS</span></div></div>
         </div>
       </div>
+      <div class="skill-footnote"><span>✳</span> Skills grow through practice. This map is a snapshot, not a finish line.</div>
     </section>
 
-    <section class="visual-journal section-wrap">
+    <section class="journal-section section-pad" id="journal">
       <div class="section-heading"><div><div class="section-kicker"><span>04</span> / OUTSIDE THE EDITOR</div><h2>A visual <em>journal.</em></h2></div><p>Photography, moments, and details<br>that inspire the way I see.</p></div>
-      <div class="gallery">
-        <figure class="gallery-tall"><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/1.jpg" alt="Photography from Yusuf's visual journal" loading="lazy"><figcaption>01 / FRAME & LIGHT</figcaption></figure>
-        <figure><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/3.JPG" alt="A moment captured by Yusuf" loading="lazy"><figcaption>02 / MOMENTS</figcaption></figure>
-        <figure><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/5.jpg" alt="Photography detail" loading="lazy"><figcaption>03 / DETAILS</figcaption></figure>
-      </div>
+      <div class="gallery"><figure class="gallery-tall"><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/1.jpg" alt="Photography from Yusuf's visual journal" loading="lazy"><figcaption>01 / FRAME & LIGHT</figcaption></figure><figure><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/3.JPG" alt="A moment captured by Yusuf" loading="lazy"><figcaption>02 / MOMENTS</figcaption></figure><figure><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/5.jpg" alt="Photography detail" loading="lazy"><figcaption>03 / DETAILS</figcaption></figure></div>
     </section>
 
-    <section class="contact section-wrap" id="contact">
-      <div class="section-kicker"><span>05</span> / HAVE SOMETHING IN MIND?</div>
-      <div class="contact-main"><h2>Let's make<br>something <em>matter.</em></h2><a class="contact-button" href="https://wa.me/6285880089081" target="_blank" rel="noreferrer" aria-label="Email Yusuf">↗</a></div>
-      <div class="contact-bottom"><p>Open to meaningful collaborations, opportunities, and conversations about building useful things.</p><div class="contact-links"><a href="https://wa.me/6285880089081" target="_blank" rel="noreferrer">EMAIL ↗</a><a href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/redpleased" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://wa.me/6285880089081" target="_blank" rel="noreferrer">WHATSAPP ↗</a></div></div>
+    <section class="final-scene scene">
+      <div class="final-moon"></div><div class="final-mountain final-mountain-one"></div><div class="final-mountain final-mountain-two"></div><div class="final-comet"></div>
+      <div class="final-copy"><p class="eyebrow">05 / THE FINAL DESTINATION</p><h2>Every journey has a beginning.<br><em>Let's create something extraordinary.</em></h2><span>UNTIL OUR PATHS CROSS AGAIN...</span></div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="section-kicker"><span>06</span> / LEAVE A LITTLE LIGHT</div><div class="contact-main"><div><p class="overline">HAVE SOMETHING IN MIND?</p><h2>Let's make<br>something <em>matter.</em></h2></div><a class="contact-button" href="https://wa.me/6285880089081" target="_blank" rel="noreferrer" aria-label="Contact Yusuf on WhatsApp">↗</a></div>
+      <div class="contact-bottom"><p>Open to meaningful collaborations, opportunities, and conversations about building useful things.</p><div class="contact-links"><a href="https://wa.me/6285880089081" target="_blank" rel="noreferrer">WHATSAPP ↗</a><a href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/redpleased" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/documents/cv.pdf" target="_blank" rel="noreferrer">DOWNLOAD CV ↗</a></div></div>
     </section>
   </main>
-  <footer class="site-footer section-wrap"><a class="brand" href="#top">YI<span>.</span></a><span>DESIGNED & BUILT BY YUSUF IMANUEL</span><span>© <span id="year"></span> · ALL RIGHTS RESERVED</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <footer class="site-footer"><a class="brand" href="#home">YI<span>✳</span></a><span>DESIGNED & BUILT BY YUSUF IMANUEL</span><span>© <span id="year"></span> · ALL RIGHTS RESERVED</span><a href="#home">BACK TO THE SKY ↑</a></footer>
 </body>
 </html>
