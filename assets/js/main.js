@@ -52,6 +52,5 @@ const stationMarker=document.querySelector(".station-marker");
 if(stationMarker&&experienceToggle)stationMarker.addEventListener("click",()=>experienceToggle.click());
 
 
-let ambientFilter=null;
 const soundScenes=[{selector:".hero",frequency:1050},{selector:".city-scene",frequency:720},{selector:".experience-section",frequency:590},{selector:".education-section",frequency:860},{selector:".skills-section",frequency:1450},{selector:".final-scene",frequency:510}];
 if("IntersectionObserver"in window){const moodObserver=new IntersectionObserver(entries=>{const active=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(active&&ambientFilter&&audioContext&&soundButton?.getAttribute("aria-pressed")==="true"){const mood=soundScenes.find(item=>document.querySelector(item.selector)===active.target);if(mood)ambientFilter.frequency.setTargetAtTime(mood.frequency,audioContext.currentTime,2.2)}},{threshold:[.15,.35,.55]});soundScenes.forEach(item=>{const section=document.querySelector(item.selector);if(section)moodObserver.observe(section)})}
