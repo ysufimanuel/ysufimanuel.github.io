@@ -89,7 +89,7 @@ const projectDescription=document.querySelector("#project-description");
 const projectTags=document.querySelector("#project-tags");
 const projectLive=document.querySelector("#project-live");
 const projectSource=document.querySelector("#project-source");
-const previewScreen=document.querySelector("#preview-screen");
+const previewIllustration=document.querySelector("#preview-illustration");
 const previewIndex=document.querySelector("#preview-index");
 function selectProject(index){
   const project=projects[index];if(!project)return;
@@ -100,9 +100,9 @@ function selectProject(index){
   if(projectTags){projectTags.replaceChildren(...project.tags.map(tag=>{const span=document.createElement("span");span.textContent=tag;return span}))}
   if(projectLive){projectLive.href=project.live||project.source;projectLive.textContent=project.live?"VIEW LIVE PROJECT ↗":"VIEW REPOSITORY ↗"}
   if(projectSource)projectSource.href=project.source;
-  if(previewScreen)previewScreen.dataset.theme=project.theme;
+  if(previewIllustration)previewIllustration.dataset.theme=project.theme;
   if(previewIndex)previewIndex.textContent=String(index+1).padStart(2,"0")+" / 04";
-  const previewLabel=document.querySelector(".preview-browser small");if(previewLabel)previewLabel.textContent=project.label;
+
 }
 projectChoices.forEach(button=>button.addEventListener("click",()=>selectProject(Number(button.dataset.project))));
 selectProject(0);
