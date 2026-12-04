@@ -175,5 +175,8 @@ if(!reducedMotion&&window.matchMedia("(hover:hover) and (pointer:fine)").matches
 
 document.addEventListener("visibilitychange",()=>{
   if(document.hidden){videos.forEach(video=>video.pause());if(audioContext&&soundButton?.getAttribute("aria-pressed")==="true")audioContext.suspend()}
-  else if(audioContext&&soundButton?.getAttribute("aria-pressed")==="true")audioContext.resume();
+  else{
+    videos.forEach(video=>{const rect=video.getBoundingClientRect();if(video.src&&rect.bottom>0&&rect.top<window.innerHeight){const playback=video.play();if(playback&&typeof playback.catch==="function")playback.catch(()=>{})}});
+    if(audioContext&&soundButton?.getAttribute("aria-pressed")==="true")audioContext.resume();
+  }
 });
