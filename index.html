@@ -1,119 +1,266 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4ef">
-  <meta name="description" content="Yusuf Imanuel is a Full-Stack Developer building thoughtful digital products, web applications and mobile experiences.">
-  <meta property="og:title" content="Yusuf Imanuel | Full-Stack Developer">
-  <meta property="og:description" content="Building useful digital experiences with thoughtful design and dependable engineering.">
-  <meta property="og:type" content="website">
-  <title>Yusuf Imanuel — Full-Stack Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10162F">
+<meta name="description" content="Yusuf Imanuel is a Full-Stack Developer building thoughtful digital products, web applications and mobile experiences.">
+<meta property="og:title" content="Yusuf Imanuel | Full-Stack Developer">
+<meta property="og:description" content="Building useful digital experiences with thoughtful design and dependable engineering.">
+<meta property="og:type" content="website">
+<title>Yusuf Imanuel — Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/paint.js" defer></script>
+<script src="assets/js/audio.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <div class="page-grain" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Yusuf Imanuel home">YI<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#work">Selected work</a><a href="#skills">Expertise</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
-    </nav>
-  </header>
+<div class="loader" id="loader" aria-hidden="true">
+  <i class="loader-comet"></i>
+  <p class="caps">Full-Stack Developer</p>
+  <p class="loader-title">Every Layer, One Thread.</p>
+  <p class="caps">Turning ideas into useful experiences · Yusuf Imanuel</p>
+  <span class="dots"><i></i><i></i><i></i></span>
+</div>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES <span class="eyebrow-line"></span> INDONESIA</p>
-        <h1>Turning ideas<br>into <em>useful</em><br>experiences<span class="period">.</span></h1>
-        <p class="hero-lead">I'm Yusuf, a Full-Stack Developer focused on building clean interfaces, practical systems, and digital products that solve real problems.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#work">Explore my work <span>↘</span></a>
-          <a class="text-link" href="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/documents/cv.pdf" target="_blank" rel="noreferrer">Download CV ↗</a><a class="text-link" href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">GitHub profile ↗</a>
-        </div>
-        <div class="hero-meta"><span>01 / 04</span><span>DESIGN MINDED · ENGINEERING FOCUSED</span></div>
-      </div>
-      <div class="hero-art">
-        <div class="art-frame">
-          <img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/img.jpg" alt="Portrait of Yusuf Imanuel" fetchpriority="high">
-          <div class="art-overlay"></div>
-          <div class="art-label"><span>FIG. 01</span><span>THE PERSON BEHIND THE PIXELS</span></div>
-        </div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="floating-note"><span class="note-mark">✳</span><span>Curiosity<br>in motion.</span></div>
-        <span class="side-index">BOGOR, WEST JAVA · 2026</span>
-      </div>
-    </section>
+<a class="skip" href="#about">Skip to content</a>
 
-    <section class="intro section-wrap" id="about">
-      <div class="section-kicker"><span>01</span> / A LITTLE INTRODUCTION</div>
-      <div class="intro-content">
-        <h2>I care about how things <em>work</em>,<br>and how they <em>feel.</em></h2>
-        <div class="intro-detail">
-          <p>I enjoy working across the stack, from shaping a clear user interface to connecting the logic and data behind it. My approach blends technical curiosity with an eye for visual detail.</p>
-          <p>Outside development, photography and music have taught me to notice composition, rhythm, and the small details that make an experience memorable.</p>
-          <a class="underlined-link" href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">A bit more about what I build <span>↗</span></a>
-        </div>
-      </div>
-    </section>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="monogram" href="#home" aria-label="Back to the top">YI</a>
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#about" data-nav="about">About</a>
+    <a href="#experience" data-nav="experience">Experience</a>
+    <a href="#skills" data-nav="skills">Skills</a>
+    <a href="#projects" data-nav="projects">Projects</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+</header>
 
-    <section class="work section-wrap" id="work">
-      <div class="section-heading"><div><div class="section-kicker"><span>02</span> / SELECTED WORK</div><h2>Built with <em>purpose.</em></h2></div><p>A selection of products and experiments<br>that reflect how I think and build.</p></div>
-      <div class="project-grid">
-        <a class="project-card project-large" href="https://getchurchly.vercel.app/login" target="_blank" rel="noreferrer">
-          <div class="project-visual church-visual"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><span>CHURCH MANAGEMENT</span></div><div class="mock-body"><div class="mock-sidebar"></div><div class="mock-main"><div class="mock-heading"></div><div class="mock-stats"><b></b><b></b><b></b></div><div class="mock-chart"></div></div></div></div><span class="visual-caption">WEB APPLICATION / 01</span></div>
-          <div class="project-info"><div><span class="project-type">WEB APP · MANAGEMENT SYSTEM</span><h3>Church Management System</h3><p>A centralized platform for church operations, member records, finances, and service schedules.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>JavaScript</span><span>Firebase</span><span>Tailwind CSS</span></div>
-        </a>
-        <a class="project-card" href="https://github.com/ysufimanuel/churchmanagement" target="_blank" rel="noreferrer">
-          <div class="project-visual mobile-visual"><div class="phone"><div class="phone-notch"></div><div class="phone-screen"><div class="phone-greet">Good morning</div><div class="phone-title">Your church<br>at a glance.</div><div class="phone-card"></div><div class="phone-row"><i></i><i></i><i></i></div><div class="phone-lines"></div></div></div><span class="visual-caption">ANDROID / 02</span></div>
-          <div class="project-info"><div><span class="project-type">ANDROID · NATIVE APP</span><h3>Churchly Mobile</h3><p>A native Android companion for church management workflows.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>Kotlin</span><span>Jetpack Compose</span><span>Android</span></div>
-        </a>
-        <a class="project-card" href="https://store-id-ysufimanuel.vercel.app" target="_blank" rel="noreferrer">
-          <div class="project-visual store-visual"><div class="store-card"><span>STORE.ID / BUSINESS OVERVIEW</span><strong>Rp 24.850.000</strong><small>Total revenue</small><div class="store-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-caption">BUSINESS PLATFORM / 03</span></div>
-          <div class="project-info"><div><span class="project-type">WEB APP · BUSINESS PLATFORM</span><h3>Store.id</h3><p>A business workspace connecting sales, finance, and inventory operations.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>Next.js</span><span>Supabase</span><span>JavaScript</span></div>
-        </a>
-        <a class="project-card project-large" href="https://pillarians-group.vercel.app" target="_blank" rel="noreferrer">
-          <div class="project-visual growth-visual"><div class="growth-word">PILLARIANS<span>GROUP</span></div><div class="growth-orb"></div><span class="visual-caption">CORPORATE WEBSITE / 04</span></div>
-          <div class="project-info"><div><span class="project-type">CORPORATE · WEB EXPERIENCE</span><h3>Pillarians Group</h3><p>A corporate digital presence built around clarity, credibility, and a refined visual system.</p></div><span class="project-arrow">↗</span></div>
-          <div class="tag-row"><span>HTML</span><span>CSS</span><span>Firebase</span><span>Vercel</span></div>
-        </a>
-      </div>
-      <div class="work-foot"><span>MORE EXPERIMENTS & SOURCE CODE</span><a class="underlined-link" href="https://github.com/ysufimanuel?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span>↗</span></a></div>
-    </section>
+<div class="rail" id="rail" aria-label="Scenes"></div>
+<div class="chapter-tag" aria-live="polite"><span id="chapterNo">I</span><span id="chapterName">The Sky</span></div>
+<div class="sound">
+  <button id="soundBtn" type="button" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="soundLabel">Turn sound on</span></button>
+  <input id="volume" type="range" min="0" max="100" value="60" aria-label="Volume">
+</div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
 
-    <section class="expertise section-wrap" id="skills">
-      <div class="section-kicker"><span>03</span> / WHAT I BRING</div>
-      <div class="expertise-layout"><h2>Thoughtful<br>from <em>front to back.</em></h2>
-        <div class="expertise-list">
-          <article><span>01</span><div><h3>Frontend development</h3><p>Responsive interfaces, component-driven layouts, accessibility, and interaction design.</p><small>HTML · CSS · JavaScript · Tailwind CSS</small></div></article>
-          <article><span>02</span><div><h3>Backend & data</h3><p>Application logic, authentication, database structures, and practical integrations.</p><small>Firebase · Supabase · REST APIs</small></div></article>
-          <article><span>03</span><div><h3>Product thinking</h3><p>Turning requirements into usable flows, clear information, and maintainable solutions.</p><small>UI/UX · Git · Problem solving</small></div></article>
-        </div>
+<main>
+<!-- I. The Sky -->
+<section class="chapter hero" id="home" data-nav="home" data-no="I" data-name="The Sky" data-mood="sky" style="--len:2">
+  <div class="stage">
+    <canvas class="scene" data-scene="sky"></canvas>
+    <canvas class="fx" data-fx="hero"></canvas>
+    <button class="hit hit-comet" type="button" aria-label="Wake the comet"></button>
+    <div class="hero-copy">
+      <p class="caps">Every layer, one thread. Turning ideas into useful experiences.</p>
+      <p class="welcome">Welcome to my world.</p>
+      <h1>Yusuf Imanuel</h1>
+      <p class="caps">Full-Stack Developer</p>
+      <p class="headline">Every Journey Begins With a Dream.</p>
+      <p class="support">A creative mind. A digital universe. Countless possibilities.</p>
+      <div class="actions">
+        <button class="pill pill-light" id="begin" type="button">Begin the Journey</button>
+        <a class="pill" href="#projects">See Projects</a>
+        <a class="pill" href="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/documents/cv.pdf" target="_blank" rel="noreferrer">Download CV</a>
       </div>
-    </section>
+    </div>
+    <p class="scroll-cue caps">Scroll to explore</p>
+  </div>
+</section>
 
-    <section class="visual-journal section-wrap">
-      <div class="section-heading"><div><div class="section-kicker"><span>04</span> / OUTSIDE THE EDITOR</div><h2>A visual <em>journal.</em></h2></div><p>Photography, moments, and details<br>that inspire the way I see.</p></div>
-      <div class="gallery">
-        <figure class="gallery-tall"><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/1.jpg" alt="Photography from Yusuf's visual journal" loading="lazy"><figcaption>01 / FRAME & LIGHT</figcaption></figure>
-        <figure><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/3.JPG" alt="A moment captured by Yusuf" loading="lazy"><figcaption>02 / MOMENTS</figcaption></figure>
-        <figure><img src="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/img/gallery/5.jpg" alt="Photography detail" loading="lazy"><figcaption>03 / DETAILS</figcaption></figure>
+<!-- II. The Celestial Journey -->
+<section class="chapter celestial" id="journey" data-nav="home" data-no="II" data-name="The Celestial Journey" data-mood="celestial" style="--len:2.4">
+  <div class="stage">
+    <canvas class="scene" data-scene="celestial"></canvas>
+    <canvas class="fx" data-fx="celestial"></canvas>
+    <button class="hit hit-comet big" type="button" aria-label="Wake the comet"></button>
+    <p class="line words" data-from="0.18" data-to="0.7">Somewhere Between Imagination and Reality...</p>
+  </div>
+</section>
+
+<section class="chapter interlude" id="interlude" data-nav="home" data-no="II" data-name="The Celestial Journey" data-mood="celestial" style="--len:3">
+  <div class="stage">
+    <canvas class="scene" data-scene="dream"></canvas>
+    <canvas class="fx" data-fx="dream"></canvas>
+    <div class="letterbox" aria-hidden="true"></div>
+    <p class="line words" data-from="0.12" data-to="0.38" data-out="0.42">This is where my journey begins.</p>
+    <p class="line words" data-from="0.45" data-to="0.65" data-out="0.69">The front end and the back end. Two worlds,</p>
+    <p class="line words" data-from="0.72" data-to="0.92">one thread between them.</p>
+  </div>
+</section>
+
+<section class="chapter paper" id="idea" data-nav="about" data-no="II" data-name="The Celestial Journey" data-mood="celestial" style="--len:3.4">
+  <div class="stage">
+    <canvas class="scene" data-scene="paper"></canvas>
+    <canvas class="fx" data-fx="paper"></canvas>
+    <div class="beat" data-in="0.1" data-out="0.34"><h2>I care about how things work, and how they feel.</h2></div>
+    <div class="beat" data-in="0.38" data-out="0.62"><p class="quote">I'm Yusuf, a Full-Stack Developer focused on building clean interfaces, practical systems, and digital products that solve real problems.</p></div>
+    <div class="beat keywords" data-in="0.68" data-out="1.2">
+      <ul><li>Web applications</li><li>Mobile experiences</li><li>UI/UX</li><li>REST APIs</li><li>Photography</li><li>Music</li></ul>
+      <p class="caps">Keep scrolling. The city lights are waking up.</p>
+    </div>
+  </div>
+</section>
+
+<!-- III. The City -->
+<section class="chapter city" id="about" data-nav="about" data-no="III" data-name="The City" data-mood="city" style="--len:6">
+  <div class="stage">
+    <canvas class="scene" data-scene="city"></canvas>
+    <canvas class="fx" data-fx="city"></canvas>
+    <div class="city-title beat" data-in="0.04" data-out="0.17"><h2>A city of moments,<br>each one a story.</h2><p>Scroll through the evening, or choose a place.</p></div>
+    <div class="places">
+      <article class="glass place" data-place="The Rooftop" style="--x:60%;--y:58%">
+        <p class="tag">The Rooftop</p><h3>Hello, I'm Yusuf</h3>
+        <p>I enjoy working across the stack, from shaping a clear user interface to connecting the logic and data behind it. My approach blends technical curiosity with an eye for visual detail.</p>
+        <dl><div><dt>Title</dt><dd>Full-Stack Developer</dd></div><div><dt>Location</dt><dd>Bogor, West Java, Indonesia</dd></div><div><dt>Status</dt><dd>Available for opportunities</dd></div></dl>
+      </article>
+      <article class="glass place" data-place="The Library" style="--x:42%;--y:42%">
+        <p class="tag">The Library</p><h3>Academic Background</h3>
+        <ul class="timeline">
+          <li><b>Syadam Vocational High School</b><span>2023–2025</span></li>
+          <li><b>Wiyata Mandala Junior High School</b><span>2019–2023</span></li>
+          <li><b>Tonjong 01 Elementary School</b><span>2013–2019</span></li>
+        </ul>
+      </article>
+      <article class="glass place" data-place="The Evening Train" style="--x:56%;--y:54%">
+        <p class="tag">The Evening Train</p><h3>Professional Journey</h3>
+        <p>Secretary of the student council at SMK Syadam Bojonggede, an internship at PT. Trinity Media Indonesia, and freelance work as a social media specialist.</p>
+        <p>Today I build web applications, business platforms and mobile experiences.</p>
+      </article>
+      <article class="glass place" data-place="The Setting Sun" style="--x:36%;--y:45%">
+        <p class="tag">The Setting Sun</p><h3>Beyond the Code</h3>
+        <p>Outside development, photography and music have taught me to notice composition, rhythm, and the small details that make an experience memorable.</p>
+      </article>
+      <article class="glass place" data-place="The Tower" style="--x:62%;--y:44%">
+        <p class="tag">The Tower</p><h3>Where I'm Heading</h3>
+        <p>Turning ideas into useful experiences. I'm open to meaningful collaborations, opportunities, and conversations about building useful things.</p>
+      </article>
+    </div>
+    <div class="place-tabs" id="placeTabs"></div>
+  </div>
+</section>
+
+<!-- IV. The Railway -->
+<section class="chapter railway" id="experience" data-nav="experience" data-no="IV" data-name="The Railway" data-mood="railway" style="--len:5">
+  <div class="stage">
+    <canvas class="scene" data-scene="railway"></canvas>
+    <canvas class="fx" data-fx="railway"></canvas>
+    <div class="glass title-card"><p class="tag">The Railway <span lang="ja">鉄道</span></p><h2>Every role, <em>a station</em> on the line.</h2></div>
+    <div class="stations">
+      <article class="glass station" data-sign="Origin" data-sub="Student council">
+        <p class="tag">Station: Origin</p><h3>Secretary of OSIS</h3><p class="org">Student Council, SMK Syadam Bojonggede</p>
+      </article>
+      <article class="glass station" data-sign="Internship" data-sub="Trinity Media">
+        <p class="tag">Station: Internship</p><h3>Intern</h3><p class="org">PT. Trinity Media Indonesia</p>
+      </article>
+      <article class="glass station" data-sign="Freelance" data-sub="Social media">
+        <p class="tag">Station: Freelance</p><h3>Social Media Specialist</h3><p class="org">Freelance</p>
+        <p>Social media management.</p>
+      </article>
+      <article class="glass station" data-sign="Present" data-sub="Full-stack">
+        <p class="tag">Station: Present</p><h3>Full-Stack Developer</h3><p class="org">Available for opportunities</p>
+        <p>Building clean interfaces, practical systems, and digital products that solve real problems.</p>
+        <ul class="two"><li>Church Management System</li><li>Churchly Mobile</li><li>Store.id</li><li>Pillarians Group</li></ul>
+      </article>
+    </div>
+    <div class="track" id="track"><i class="track-train" aria-hidden="true"></i></div>
+  </div>
+</section>
+
+<!-- V. The Stars -->
+<section class="chapter stars" id="skills" data-nav="skills" data-no="V" data-name="The Stars" data-mood="stars" style="--len:3">
+  <div class="stage">
+    <canvas class="scene" data-scene="stars"></canvas>
+    <canvas class="fx" data-fx="stars"></canvas>
+    <div class="stars-title"><p class="tag">The Stars <span lang="ja">星座</span></p><h2>Every skill, a star.<br>Together, a constellation.</h2><p>Touch a star to see the tools I use and how they connect.</p></div>
+    <div class="constellation" id="constellation">
+      <article class="skill" data-x="36" data-y="40" data-x-m="22" data-y-m="44" data-links="1,2" data-kanji="面"><h3>Frontend Development</h3><p>Responsive interfaces, component-driven layouts, accessibility, and interaction design.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind CSS</li><li>Next.js</li></ul></article>
+      <article class="skill" data-x="50" data-y="30" data-x-m="62" data-y-m="40" data-links="2,3" data-kanji="基"><h3>Backend &amp; Data</h3><p>Application logic, authentication, database structures, and practical integrations.</p><ul><li>Firebase</li><li>Supabase</li><li>REST APIs</li></ul></article>
+      <article class="skill" data-x="52" data-y="50" data-x-m="46" data-y-m="53" data-links="4,5" data-kanji="言"><h3>Programming Languages</h3><p>The languages behind the projects on this line.</p><ul><li>JavaScript</li><li>Kotlin</li><li>HTML</li><li>CSS</li></ul></article>
+      <article class="skill" data-x="68" data-y="36" data-x-m="80" data-y-m="53" data-links="4" data-kanji="携"><h3>Mobile</h3><p>Native Android companions for real workflows.</p><ul><li>Android</li><li>Kotlin</li><li>Jetpack Compose</li></ul></article>
+      <article class="skill" data-x="63" data-y="55" data-x-m="73" data-y-m="68" data-links="6" data-kanji="具"><h3>Tools &amp; Technologies</h3><p>Version control, hosting, and everyday work tools.</p><ul><li>Git</li><li>Vercel</li><li>Firebase</li><li>Microsoft Word</li><li>Excel</li><li>PowerPoint</li></ul></article>
+      <article class="skill" data-x="41" data-y="66" data-x-m="20" data-y-m="64" data-links="6" data-kanji="創"><h3>UI/UX &amp; Product Thinking</h3><p>Turning requirements into usable flows, clear information, and maintainable solutions.</p><ul><li>UI/UX</li><li>Interaction design</li><li>Problem solving</li></ul></article>
+      <article class="skill" data-x="59" data-y="73" data-x-m="48" data-y-m="75" data-links="7" data-kanji="和"><h3>Teamwork</h3><p>How I work with people.</p><ul><li>Strong collaboration</li><li>Leadership in student council</li><li>Working under pressure</li></ul></article>
+      <article class="skill" data-x="29" data-y="80" data-x-m="26" data-y-m="83" data-links="5" data-kanji="写"><h3>Creative</h3><p>An eye for composition and rhythm.</p><ul><li>Photography</li><li>Music</li><li>Social media management</li></ul></article>
+    </div>
+    <aside class="glass skill-panel" id="skillPanel" hidden></aside>
+  </div>
+</section>
+
+<!-- VI. The Memories -->
+<section class="chapter memories" id="projects" data-nav="projects" data-no="VI" data-name="The Memories" data-mood="projects" style="--len:2.6">
+  <div class="stage">
+    <canvas class="scene" data-scene="memories"></canvas>
+    <canvas class="fx" data-fx="memories"></canvas>
+    <div class="gallery-head"><h2>The memory gallery</h2><div class="filters" id="filters" role="group" aria-label="Filter projects"></div></div>
+    <div class="gallery" id="gallery">
+      <!-- To add a project, copy one <article>. data-image may point to a screenshot, e.g. assets/media/store.webp -->
+      <article class="project" data-cat="Web Applications" data-art="city" data-image="" data-kind="Web app · Management system" data-sub="One place for church operations." data-tech="JavaScript,Firebase,Tailwind CSS" data-features="Member records|Finances|Service schedules|Church operations" data-live="https://getchurchly.vercel.app/login" data-code="">
+        <h3>Church Management System</h3><p>A centralized platform for church operations, member records, finances, and service schedules.</p><a href="https://getchurchly.vercel.app/login" target="_blank" rel="noreferrer">Visit project</a></article>
+      <article class="project" data-cat="Mobile" data-art="stars" data-image="" data-kind="Android · Native app" data-sub="Church management, in your pocket." data-tech="Kotlin,Jetpack Compose,Android" data-features="Native Android|Church management workflows" data-live="" data-code="https://github.com/ysufimanuel/churchmanagement">
+        <h3>Churchly Mobile</h3><p>A native Android companion for church management workflows.</p><a href="https://github.com/ysufimanuel/churchmanagement" target="_blank" rel="noreferrer">View on GitHub</a></article>
+      <article class="project" data-cat="Web Applications" data-art="railway" data-image="" data-kind="Web app · Business platform" data-sub="Sales, finance and stock, connected." data-tech="Next.js,Supabase,JavaScript" data-features="Sales|Finance|Inventory operations" data-live="https://store-id-ysufimanuel.vercel.app" data-code="">
+        <h3>Store.id</h3><p>A business workspace connecting sales, finance, and inventory operations.</p><a href="https://store-id-ysufimanuel.vercel.app" target="_blank" rel="noreferrer">Visit project</a></article>
+      <article class="project" data-cat="Websites" data-art="dusk" data-image="" data-kind="Corporate · Web experience" data-sub="A refined corporate presence." data-tech="HTML,CSS,Firebase,Vercel" data-features="Clarity|Credibility|Refined visual system" data-live="https://pillarians-group.vercel.app" data-code="">
+        <h3>Pillarians Group</h3><p>A corporate digital presence built around clarity, credibility, and a refined visual system.</p><a href="https://pillarians-group.vercel.app" target="_blank" rel="noreferrer">Visit project</a></article>
+    </div>
+    <a class="more" href="https://github.com/ysufimanuel?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories</a>
+  </div>
+</section>
+
+<!-- VII. The Destination -->
+<section class="chapter destination" id="contact" data-nav="contact" data-no="VII" data-name="The Destination" data-mood="contact" style="--len:2.8">
+  <div class="stage">
+    <canvas class="scene" data-scene="dusk"></canvas>
+    <canvas class="scene night" data-scene="night"></canvas>
+    <canvas class="fx" data-fx="contact"></canvas>
+    <button class="hit hit-comet final" type="button" aria-label="Wake the comet"></button>
+    <div class="contact-block" id="contactBlock">
+      <h2>Every Journey Has a Beginning.</h2>
+      <p class="headline">Let's Create Something Extraordinary.</p>
+      <div class="glass contact-panel">
+        <ul class="links">
+          <li><a href="mailto:yusufimanuel42@gmail.com"><span>Email</span>yusufimanuel42@gmail.com</a></li>
+          <li><a href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer"><span>GitHub</span>ysufimanuel</a></li>
+          <li><a href="https://www.instagram.com/redpleased" target="_blank" rel="noreferrer"><span>Instagram</span>@redpleased</a></li>
+          <li><a href="https://wa.me/6285880089081" target="_blank" rel="noreferrer"><span>WhatsApp</span>+62 858 8008 9081</a></li>
+          <li><a class="pill" href="https://raw.githubusercontent.com/ysufimanuel/portofolio/main/documents/cv.pdf" target="_blank" rel="noreferrer">Download CV</a></li>
+        </ul>
+        <form id="form">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Message<textarea name="message" rows="3" required></textarea></label>
+          <button class="pill pill-light" type="submit">Let's Connect</button>
+          <p class="form-note" id="formNote" role="status">Opens WhatsApp with your message ready to send.</p>
+        </form>
       </div>
-    </section>
+    </div>
+    <div class="farewell" id="farewell">
+      <p>Until Our Paths Cross Again...</p>
+      <footer>© <span id="year">2026</span> Yusuf Imanuel. Every layer, one thread. <a href="#home">Back to the sky</a></footer>
+    </div>
+  </div>
+</section>
+</main>
 
-    <section class="contact section-wrap" id="contact">
-      <div class="section-kicker"><span>05</span> / HAVE SOMETHING IN MIND?</div>
-      <div class="contact-main"><h2>Let's make<br>something <em>matter.</em></h2><a class="contact-button" href="https://wa.me/6285880089081" target="_blank" rel="noreferrer" aria-label="Email Yusuf">↗</a></div>
-      <div class="contact-bottom"><p>Open to meaningful collaborations, opportunities, and conversations about building useful things.</p><div class="contact-links"><a href="https://wa.me/6285880089081" target="_blank" rel="noreferrer">EMAIL ↗</a><a href="https://github.com/ysufimanuel" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/redpleased" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://wa.me/6285880089081" target="_blank" rel="noreferrer">WHATSAPP ↗</a></div></div>
-    </section>
-  </main>
-  <footer class="site-footer section-wrap"><a class="brand" href="#top">YI<span>.</span></a><span>DESIGNED & BUILT BY YUSUF IMANUEL</span><span>© <span id="year"></span> · ALL RIGHTS RESERVED</span><a href="#top">BACK TO TOP ↑</a></footer>
+<dialog class="show" id="show" aria-labelledby="showTitle">
+  <button class="show-close" type="button" aria-label="Close">×</button>
+  <figure><canvas id="showArt" width="900" height="760"></canvas><img id="showImg" alt="" hidden></figure>
+  <div class="show-info">
+    <p class="tag" id="showKind"></p><h3 id="showTitle"></h3><p class="show-sub" id="showSub"></p><p id="showDesc"></p>
+    <h4>Highlights</h4><ul class="two" id="showFeatures"></ul>
+    <h4>Built with</h4><ul class="chips" id="showTech"></ul>
+    <p class="show-links" id="showLinks"></p>
+    <div class="show-nav"><button type="button" id="prev"></button><button type="button" id="next"></button></div>
+  </div>
+</dialog>
+
+<div class="whisper" id="whisper" role="status"></div>
+<div class="cursor" aria-hidden="true"></div>
 </body>
 </html>
